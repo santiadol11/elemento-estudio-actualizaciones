@@ -1,9 +1,9 @@
 {
-  "version": "1.66",
-  "file": "versiones/1.66/ELEMENTO_Estudio.html.gz",
-  "sha256": "2908bf5f118e7404815ebb82a3e8626367ca12861e32cffa493636efd830f690",
-  "size": 8602768,
+  "version": "1.67",
+  "file": "versiones/1.67/ELEMENTO_Estudio.html.gz",
+  "sha256": "fff89c6c62112d71aba782dc7f95353136676eae45732d0abe45b2c53c5733b4",
+  "size": 8603357,
   "minShell": 1,
   "date": "2026-11-28",
-  "notes": "1.66 — Viñetas 3.2: «+ Pieza» copia la que estás haciendo\n- «+ Pieza» (o la tecla N) agrega una copia de la pieza elegida —misma transicion, colores y textos— al lado, sin el video, y enseguida te pide el video nuevo (cargar archivo o uno que ya este en el paquete).\n- ▾ al lado de «+ Pieza»: tus predeterminadas («Guardar la actual como predeterminada», quedan para todos los paquetes), y «Pieza en blanco». Ya no aparece la ventana con todas las funciones."
+  "notes": "1.67 — Brillo de flechas y packs en PNG\n- Cotizaciones: interruptor «Brillo en las flechas» (en Textos, al lado del tipo de flecha, y en Diseño). Al apagarlo y volver a prenderlo recuerda la fuerza que tenias.\n- Pack de iconos de Meteoro y pack de flechas de Cotizaciones: ahora se eligen en .mov animado, PNG fijo (una imagen por icono) o Secuencia PNG (carpeta con cada cuadro), todo con transparencia y tambien desde el navegador."
 }
