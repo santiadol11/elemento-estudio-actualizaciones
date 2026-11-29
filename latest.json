@@ -1,9 +1,9 @@
 {
-  "version": "1.71",
-  "file": "versiones/1.71/ELEMENTO_Estudio.html.gz",
-  "sha256": "6a511ee4201d3ed650f6330e8ff48ef54ecca6ae4f6872f5c3f026a5ec553a85",
-  "size": 8606304,
+  "version": "1.72",
+  "file": "versiones/1.72/ELEMENTO_Estudio.html.gz",
+  "sha256": "fd1eb9f8e0818b41c1ea141872a8bb3ab24d78e64fb53965fe703803005f1b06",
+  "size": 8606714,
   "minShell": 1,
   "date": "2026-11-29",
-  "notes": "1.71 — Meteoro: minimas y maximas del extendido\n- Arreglado: cuando la pagina de Meteorologia pone la fecha sola debajo del dia («Miercoles» / «2»), Meteoro tomaba ese numero como temperatura (por ejemplo, minima de 2° el miercoles 2). Ahora la reconoce como fecha y primero usa los numeros con «°»."
+  "notes": "1.72 — Cotizaciones 1.8: flecha en compra y en venta\n- En «Vidrio naranja» y «Franja ancha» cada precio lleva su flecha al lado: se ve si la compra y la venta estan mas caras, mas baratas o igual. Interruptor «Flecha en compra y en venta» en Textos › Flechas (viene prendido)."
 }
