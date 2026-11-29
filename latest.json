@@ -1,9 +1,9 @@
 {
-  "version": "1.70",
-  "file": "versiones/1.70/ELEMENTO_Estudio.html.gz",
-  "sha256": "879e3605190fa2c6c8023c9c847d56db504c7fb2e5ee4b97daababfbe496b3f3",
-  "size": 8606103,
+  "version": "1.71",
+  "file": "versiones/1.71/ELEMENTO_Estudio.html.gz",
+  "sha256": "6a511ee4201d3ed650f6330e8ff48ef54ecca6ae4f6872f5c3f026a5ec553a85",
+  "size": 8606304,
   "minShell": 1,
   "date": "2026-11-29",
-  "notes": "1.70 — Arreglos en las placas de vidrio\n- Meteoro «Extendido · vidrio»: ahora respeta el estilo y el color de iconos que elijas en Diseño › Iconos (antes quedaban fijos). Al elegir la placa arrancan lineales en naranja.\n- Cotizaciones «Vidrio naranja»: titulos «COMPRA» y «VENTA» arriba de cada columna (se cambian en Textos)."
+  "notes": "1.71 — Meteoro: minimas y maximas del extendido\n- Arreglado: cuando la pagina de Meteorologia pone la fecha sola debajo del dia («Miercoles» / «2»), Meteoro tomaba ese numero como temperatura (por ejemplo, minima de 2° el miercoles 2). Ahora la reconoce como fecha y primero usa los numeros con «°»."
 }
