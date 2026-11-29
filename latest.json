@@ -1,9 +1,9 @@
 {
-  "version": "1.72",
-  "file": "versiones/1.72/ELEMENTO_Estudio.html.gz",
-  "sha256": "fd1eb9f8e0818b41c1ea141872a8bb3ab24d78e64fb53965fe703803005f1b06",
-  "size": 8606714,
+  "version": "1.73",
+  "file": "versiones/1.73/ELEMENTO_Estudio.html.gz",
+  "sha256": "63657abc4e721b701c668848288071acdddcc4ba79dd19b5ef9c58ab77490fbe",
+  "size": 8606703,
   "minShell": 1,
   "date": "2026-11-29",
-  "notes": "1.72 — Cotizaciones 1.8: flecha en compra y en venta\n- En «Vidrio naranja» y «Franja ancha» cada precio lleva su flecha al lado: se ve si la compra y la venta estan mas caras, mas baratas o igual. Interruptor «Flecha en compra y en venta» en Textos › Flechas (viene prendido)."
+  "notes": "1.73 — Meteoro «Extendido · vidrio»\n- Todos los dias de las pestañas van con la misma letra (en negrita); antes solo el primero."
 }
