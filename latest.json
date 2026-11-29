@@ -1,9 +1,9 @@
 {
-  "version": "1.68",
-  "file": "versiones/1.68/ELEMENTO_Estudio.html.gz",
-  "sha256": "22aba5db384c93f480177676ccdc9637a5744965809a23c2836118fb2a53da50",
-  "size": 8603415,
+  "version": "1.69",
+  "file": "versiones/1.69/ELEMENTO_Estudio.html.gz",
+  "sha256": "b8fa7ffc4a369c499b5d5d072ce3dce54c2c9ccbcf826d34e15a3394612a61d2",
+  "size": 8605886,
   "minShell": 1,
-  "date": "2026-11-28",
-  "notes": "1.68 — Cotizaciones: «Brillo en las flechas» apaga todo el brillo\n- Al apagar el interruptor tambien se apaga la animacion de flechas «Brillo» (si estaba elegida). Asi las flechas y el pack de flechas en PNG / .mov salen sin ningun resplandor."
+  "date": "2026-11-29",
+  "notes": "1.69 — Placas de vidrio: Cotizaciones y Meteoro extendido\n- Fondo nuevo «Vidrio» en Cotizaciones y en Meteoro: es el mismo «Vidrio acanalado» de Background (con sus variaciones), sin tener que guardarlo antes.\n- Cotizaciones 1.7: estilo «Vidrio naranja» (Plantilla): titulo arriba, una fila por moneda con la bandera a la izquierda y la flecha a la derecha, en filas de vidrio esmerilado. «Vidrio de las filas» en Fondo.\n- Meteoro 3.5: «Extendido · vidrio»: titulo de dos renglones, tarjetas con pestaña de color y cuerpo de vidrio, iconos lineales en el color que elijas y «min / max». Colores de la placa en el panel de datos."
 }
