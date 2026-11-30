@@ -259,5 +259,14 @@
     "minShell": 1,
     "date": "2026-11-29",
     "notes": "1.74 — Meteoro: extendido con los datos correctos\n- «Extendido · vidrio» ahora muestra el selector de ciudad, «Empieza desde» y «Cantidad de dias» como los demas extendidos, y arranca en Asuncion (antes podia tomar otra ciudad: por eso salian otras temperaturas y tormentas).\n- La pagina de pronostico por ciudad que pone «32º 21º» y despues «MAX MIN» ahora se lee bien en todas las ciudades."
+  },
+  {
+    "version": "1.75",
+    "file": "versiones/1.75/ELEMENTO_Estudio.html.gz",
+    "sha256": "499066024e47d456ea19c2fa95d2c55b5b288ca7a071829adb7f48437bbc3cfc",
+    "size": 8607637,
+    "minShell": 1,
+    "date": "2026-11-30",
+    "notes": "1.75 — Meteoro 3.6: marco en «Extendido · franjas» y «Por horas»\n- Las tarjetas van dentro de un marco: relleno claro semitransparente, borde blanco, esquina de arriba a la izquierda casi recta y las demas redondeadas. Con el marco, las tarjetas tambien toman la forma nueva (esquinas grandes, borde blanco grueso y pestaña redondeada).\n- Opciones en el panel de datos › «Marco»: prender / apagar, color del relleno y del borde, transparencia y grosor. Cada plantilla guarda las suyas. Viene prendido."
   }
 ]
