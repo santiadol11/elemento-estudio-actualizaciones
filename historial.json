@@ -268,5 +268,14 @@
     "minShell": 1,
     "date": "2026-11-30",
     "notes": "1.75 — Meteoro 3.6: marco en «Extendido · franjas» y «Por horas»\n- Las tarjetas van dentro de un marco: relleno claro semitransparente, borde blanco, esquina de arriba a la izquierda casi recta y las demas redondeadas. Con el marco, las tarjetas tambien toman la forma nueva (esquinas grandes, borde blanco grueso y pestaña redondeada).\n- Opciones en el panel de datos › «Marco»: prender / apagar, color del relleno y del borde, transparencia y grosor. Cada plantilla guarda las suyas. Viene prendido."
+  },
+  {
+    "version": "1.76",
+    "file": "versiones/1.76/ELEMENTO_Estudio.html.gz",
+    "sha256": "68599400d4266df88ca307806e7ce3356fcbfe10b3d66103cdf6a10e2f15175e",
+    "size": 8607875,
+    "minShell": 1,
+    "date": "2026-11-30",
+    "notes": "1.76 — Cotizaciones 1.9: «Franja ancha» en todos los tamaños\n- En 16:9, 9:16, 1:1 y 4:5 la placa ahora tiene su propio armado: titulo arriba, filas grandes centradas en la pantalla y los circulos decorativos en las esquinas. En 6:1 queda igual que antes."
   }
 ]
