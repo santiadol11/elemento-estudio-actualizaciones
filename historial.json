@@ -286,5 +286,14 @@
     "minShell": 1,
     "date": "2026-11-30",
     "notes": "1.77 — Cotizaciones: filas en negro y placa centrada\n- «Franja ancha»: las filas son negras con poca opacidad (combinan con cualquier fondo). Color y opacidad en Fondo › Filas.\n- Diseño › Tamaño y posicion: boton «Centrar». Ademas, al cambiar de formato la placa vuelve al centro (antes conservaba el corrimiento del formato anterior y quedaba corrida a un costado)."
+  },
+  {
+    "version": "1.78",
+    "file": "versiones/1.78/ELEMENTO_Estudio.html.gz",
+    "sha256": "d6f179e582900ebf8cbe976f77fb303c95460baabf0d385bec0a5cee42711105",
+    "size": 8608476,
+    "minShell": 1,
+    "date": "2026-11-30",
+    "notes": "1.78 — Cotizaciones: entrada de las filas mas prolija\n- En «Franja ancha» y «Vidrio naranja» el aro de la bandera y la fila son una sola forma: ya no se ve una zona mas oscura donde se juntan ni un pedazo de fila antes de que aparezca la bandera.\n- La bandera entra primero, la fila sale desde adentro de ella y el nombre, los precios y las flechas se van descubriendo a medida que la fila se abre."
   }
 ]
