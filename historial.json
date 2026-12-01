@@ -304,5 +304,14 @@
     "minShell": 1,
     "date": "2026-11-30",
     "notes": "1.79 — Meteoro 3.7: «Del dia · vidrio»\n- Nueva placa en «De hoy»: titulo de dos renglones, barra de color con la fecha («MARTES 1 DE DICIEMBRE») y caja de vidrio con el icono, «min° / max°» y el texto del pronostico a la derecha. Se adapta a 16:9, 9:16, 1:1 y 4:5.\n- Al elegirla, el fondo pasa a «Vidrio» (el de Background) y los iconos a lineales en naranja; todo se puede cambiar (por ejemplo fondo «Transparente» para ponerla encima en el aire).\n- Colores de la placa en el panel de datos (barra, fecha, temperaturas, texto del pronostico y cuanto vidrio).\n- «Extendido · vidrio» y «Del dia · vidrio»: ahora tambien se puede cambiar el titulo desde el panel."
+  },
+  {
+    "version": "1.80",
+    "file": "versiones/1.80/ELEMENTO_Estudio.html.gz",
+    "sha256": "651def931c41b8f1b0de1ba421c771b1e4386699237378a4d6e8e373d3437555",
+    "size": 8614200,
+    "minShell": 1,
+    "date": "2026-12-01",
+    "notes": "1.80 — Cotizaciones 2.0 «abierta» + Background 2.4: «Lluvia de imagenes»\n- Cotizaciones: cualquier plantilla se puede cambiar sin crear una nueva. · Titulo: lugar (izquierda / centro / derecha / como la plantilla), moverlo a mano, recuadro con degradado de dos colores. · Filas (Diseno › «Filas a tu gusto»): relleno vidrio, color solido o degradado (dos colores y opacidades), con o sin borde, numeros en negrita, etiquetas COMPRA/VENTA arriba si o no, alineacion, tamano, largo, separacion y posicion. · Boton «Volver titulo y filas a su lugar» y «Una sola flecha / Flecha en compra y venta». · Fondo › «Imagen encima»: una foto (por ejemplo billetes) a un costado o en todo el cuadro, con desvanecido, opacidad, fusion y un zoom lento que empalma.\n- Background: nueva capa «Lluvia de imagenes» (en Agregar capa › Archivo). Cargas varios PNG y caen como al azar, cada vez desde otro lugar, pero el loop empalma perfecto. Se configura cantidad, tamano, tamanos distintos, velocidad, direccion (caen, suben, diagonal, de costado), giro, vaiven, profundidad, opacidad y pintarlas de un color. «Otra semilla» cambia el reparto."
   }
 ]
