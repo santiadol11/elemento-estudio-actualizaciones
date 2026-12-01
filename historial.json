@@ -322,5 +322,14 @@
     "minShell": 1,
     "date": "2026-12-01",
     "notes": "1.81 — Cotizaciones 2.1\n- «Vidrio naranja» trae de fabrica la version amarilla: titulo y filas con degradado amarillo-naranja a la izquierda, numeros en negrita, una sola flecha y la foto encima a la derecha (si cargas una en Fondo › Imagen encima). Si ya la estabas usando, toca la plantilla otra vez para tomar los nuevos valores.\n- «Volver titulo y filas a su lugar» vuelve a la posicion de la plantilla elegida."
+  },
+  {
+    "version": "1.82",
+    "file": "versiones/1.82/ELEMENTO_Estudio.html.gz",
+    "sha256": "09c17e475b1d312b3b6e48b5bdf84207bcfc19874881b4eee1bdd49bf5b81e6b",
+    "size": 8614445,
+    "minShell": 1,
+    "date": "2026-12-01",
+    "notes": "1.82 — Cotizaciones 2.2\n- Si el titulo habia quedado vacio, al elegir una plantilla vuelve a aparecer «COTIZACIONES». (El texto se cambia en Textos › Titulo.)"
   }
 ]
