@@ -1,9 +1,9 @@
 {
-  "version": "1.82",
-  "file": "versiones/1.82/ELEMENTO_Estudio.html.gz",
-  "sha256": "09c17e475b1d312b3b6e48b5bdf84207bcfc19874881b4eee1bdd49bf5b81e6b",
-  "size": 8614445,
+  "version": "1.83",
+  "file": "versiones/1.83/ELEMENTO_Estudio.html.gz",
+  "sha256": "055a7d5832908405f81974d077b731f4fca246c23b25223f430f0ece35fd8fc4",
+  "size": 8614950,
   "minShell": 1,
   "date": "2026-12-01",
-  "notes": "1.82 — Cotizaciones 2.2\n- Si el titulo habia quedado vacio, al elegir una plantilla vuelve a aparecer «COTIZACIONES». (El texto se cambia en Textos › Titulo.)"
+  "notes": "1.83 — Cotizaciones 2.3\n- «Vidrio naranja» queda de fabrica igual al diseno de referencia: titulo naranja con letra negra, filas amarillas mas grandes, nombre centrado, compra / venta / flecha en su lugar y flecha mas grande.\n- Diseno › Filas › «Nombre y numeros»: nombre a la izquierda o centrado, tamano de la letra, lugar de la compra, de la venta y de la flecha, y tamano de la flecha."
 }
