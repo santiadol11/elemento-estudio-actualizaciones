@@ -340,5 +340,14 @@
     "minShell": 1,
     "date": "2026-12-01",
     "notes": "1.83 — Cotizaciones 2.3\n- «Vidrio naranja» queda de fabrica igual al diseno de referencia: titulo naranja con letra negra, filas amarillas mas grandes, nombre centrado, compra / venta / flecha en su lugar y flecha mas grande.\n- Diseno › Filas › «Nombre y numeros»: nombre a la izquierda o centrado, tamano de la letra, lugar de la compra, de la venta y de la flecha, y tamano de la flecha."
+  },
+  {
+    "version": "1.84",
+    "file": "versiones/1.84/ELEMENTO_Estudio.html.gz",
+    "sha256": "6511360463e21efce0f759fbb3b68707c6f82bc82f6e18092edee6bfb1208143",
+    "size": 8614950,
+    "minShell": 1,
+    "date": "2026-12-01",
+    "notes": "1.84 — Cotizaciones 2.4\n- «Vidrio naranja»: vuelven los rotulos COMPRA y VENTA arriba, y el degradado de las filas y del titulo se nota mas."
   }
 ]
