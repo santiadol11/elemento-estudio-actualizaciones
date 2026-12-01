@@ -1,9 +1,9 @@
 {
-  "version": "1.86",
-  "file": "versiones/1.86/ELEMENTO_Estudio.html.gz",
-  "sha256": "d9349d5ca607942b2fd6096b9f75a8ad6144e74ed7d142985a5e379157e67e68",
-  "size": 8614949,
+  "version": "1.87",
+  "file": "versiones/1.87/ELEMENTO_Estudio.html.gz",
+  "sha256": "21c744202f2b94242c2837cbc975242894895be081592747e54efac4729e0bfc",
+  "size": 8617129,
   "minShell": 1,
   "date": "2026-12-01",
-  "notes": "1.86 — Meteoro 3.8\n- Placas de vidrio («Del dia · vidrio» y «Extendido · vidrio»): los colores de las letras (dia, temperaturas, pronostico y titulo), la pestana y el vidrio se cambian en Diseno › Colores."
+  "notes": "1.87 — Background 2.5: «La entrevista», íconos que flotan y capa de texto\n- Nuevo fondo listo «La entrevista (tus iconos alrededor)»: vidrio + tus iconos flotando alrededor + el titulo. Al elegirlo te pide tus imagenes (PNG).\n- «Lluvia de imagenes»: nuevo movimiento «Flotan en su lugar» (repartidos parejo, se mueven suave y empalman perfecto) y «Dejar el centro libre» para el titulo. Si la imagen trae fondo blanco, se lo saca solo al cargarla.\n- Nueva capa «Texto» (Agregar capa › Texto): texto, tipografia, tamano, renglones, alineacion, lugar, sombra y movimiento (quieto, respira o flota)."
 }
