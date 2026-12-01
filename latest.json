@@ -1,9 +1,9 @@
 {
-  "version": "1.84",
-  "file": "versiones/1.84/ELEMENTO_Estudio.html.gz",
-  "sha256": "6511360463e21efce0f759fbb3b68707c6f82bc82f6e18092edee6bfb1208143",
-  "size": 8614950,
+  "version": "1.85",
+  "file": "versiones/1.85/ELEMENTO_Estudio.html.gz",
+  "sha256": "06e1a5606b08fbb5001b9f272921f90bbe2daacf95068417edd1442fc11fc725",
+  "size": 8614925,
   "minShell": 1,
   "date": "2026-12-01",
-  "notes": "1.84 — Cotizaciones 2.4\n- «Vidrio naranja»: vuelven los rotulos COMPRA y VENTA arriba, y el degradado de las filas y del titulo se nota mas."
+  "notes": "1.85 — Cotizaciones 2.5\n- «Vidrio naranja»: flecha (sube / baja / igual) en compra y en venta, con las filas un poco mas largas."
 }
