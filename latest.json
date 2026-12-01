@@ -1,9 +1,9 @@
 {
-  "version": "1.85",
-  "file": "versiones/1.85/ELEMENTO_Estudio.html.gz",
-  "sha256": "06e1a5606b08fbb5001b9f272921f90bbe2daacf95068417edd1442fc11fc725",
-  "size": 8614925,
+  "version": "1.86",
+  "file": "versiones/1.86/ELEMENTO_Estudio.html.gz",
+  "sha256": "d9349d5ca607942b2fd6096b9f75a8ad6144e74ed7d142985a5e379157e67e68",
+  "size": 8614949,
   "minShell": 1,
   "date": "2026-12-01",
-  "notes": "1.85 — Cotizaciones 2.5\n- «Vidrio naranja»: flecha (sube / baja / igual) en compra y en venta, con las filas un poco mas largas."
+  "notes": "1.86 — Meteoro 3.8\n- Placas de vidrio («Del dia · vidrio» y «Extendido · vidrio»): los colores de las letras (dia, temperaturas, pronostico y titulo), la pestana y el vidrio se cambian en Diseno › Colores."
 }
