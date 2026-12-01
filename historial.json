@@ -313,5 +313,14 @@
     "minShell": 1,
     "date": "2026-12-01",
     "notes": "1.80 — Cotizaciones 2.0 «abierta» + Background 2.4: «Lluvia de imagenes»\n- Cotizaciones: cualquier plantilla se puede cambiar sin crear una nueva. · Titulo: lugar (izquierda / centro / derecha / como la plantilla), moverlo a mano, recuadro con degradado de dos colores. · Filas (Diseno › «Filas a tu gusto»): relleno vidrio, color solido o degradado (dos colores y opacidades), con o sin borde, numeros en negrita, etiquetas COMPRA/VENTA arriba si o no, alineacion, tamano, largo, separacion y posicion. · Boton «Volver titulo y filas a su lugar» y «Una sola flecha / Flecha en compra y venta». · Fondo › «Imagen encima»: una foto (por ejemplo billetes) a un costado o en todo el cuadro, con desvanecido, opacidad, fusion y un zoom lento que empalma.\n- Background: nueva capa «Lluvia de imagenes» (en Agregar capa › Archivo). Cargas varios PNG y caen como al azar, cada vez desde otro lugar, pero el loop empalma perfecto. Se configura cantidad, tamano, tamanos distintos, velocidad, direccion (caen, suben, diagonal, de costado), giro, vaiven, profundidad, opacidad y pintarlas de un color. «Otra semilla» cambia el reparto."
+  },
+  {
+    "version": "1.81",
+    "file": "versiones/1.81/ELEMENTO_Estudio.html.gz",
+    "sha256": "9f44a7411720cd95018c861ef415f0e0ac71f2bcef8e852845adbac3b378289c",
+    "size": 8614365,
+    "minShell": 1,
+    "date": "2026-12-01",
+    "notes": "1.81 — Cotizaciones 2.1\n- «Vidrio naranja» trae de fabrica la version amarilla: titulo y filas con degradado amarillo-naranja a la izquierda, numeros en negrita, una sola flecha y la foto encima a la derecha (si cargas una en Fondo › Imagen encima). Si ya la estabas usando, toca la plantilla otra vez para tomar los nuevos valores.\n- «Volver titulo y filas a su lugar» vuelve a la posicion de la plantilla elegida."
   }
 ]
