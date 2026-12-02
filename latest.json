@@ -1,9 +1,9 @@
 {
-  "version": "1.88",
-  "file": "versiones/1.88/ELEMENTO_Estudio.html.gz",
-  "sha256": "a955b1f3f8c17fb781713e81728d00c5ba3b2b526110a6ce2774429fc62c6d75",
-  "size": 8626230,
+  "version": "1.89",
+  "file": "versiones/1.89/ELEMENTO_Estudio.html.gz",
+  "sha256": "9b407313b71ed943a4b11d803c62dba7234e2c1e3f891da7aac4b2f5e7b40b72",
+  "size": 8628522,
   "minShell": 1,
   "date": "2026-12-02",
-  "notes": "1.88 — Meteoro 3.9: «Mapa 3D · recorrido»\n- Plantilla nueva (familia Mapa): Paraguay en 3D con los 17 departamentos. Entra armandose, muestra el pais con la maxima, la minima y el icono de cada departamento, y despues recorre los departamentos que elijas.\n- El elegido sube y se agranda, los demas se oscurecen y al costado aparece una ficha grande con la fecha, el nombre, la ciudad, el icono, MAX / MIN (cuentan al aparecer) y el pronostico.\n- Pestaña «Mapa»: elegis los departamentos en el orden que quieras (o Todos / Region Oriental / Chaco), cuanto tiempo queda cada uno, cuanto tarda en pasar al siguiente, la entrada del mapa (sube, caen, se arma, fundido) y si al final vuelve al pais completo. La duracion del video se calcula sola.\n- Tres formas de mostrar cada departamento: «Se acerca» (la camara viaja), «Sale del mapa» (se despega y viene adelante) y «Se ilumina» (el mapa queda quieto).\n- Muchas opciones mas: oscurecer los demas, brillo, destello al llegar, nombre flotando, inclinacion, grosor, giro suave, sombra, colores del mapa (claro translucido, un color, por temperatura o por lluvia), etiquetas, ficha de vidrio o de color a la derecha o a la izquierda, puntitos o «3 / 8». Anda en 16:9, 9:16, 1:1 y 4:5."
+  "notes": "1.89 — Meteoro 4.0: «Completo · dia y extendido»\n- Plantilla nueva (familia De hoy): arriba la fecha, despues un panel azul con el icono y el pronostico del dia, y abajo los proximos dias en tarjetas azules con su pestana, icono y ▲ maxima / ▼ minima. Hecha sobre el diseno «meteoro noche».\n- En los datos de la izquierda elegis el dia, desde cuando empieza el extendido y cuantos dias (2 a 7).\n- Diseno › Colores: azul oscuro y claro, opacidad, color de la fecha y las pestanas, borde, redondeo, flechas y su color, iconos de noche (luna) y dias en mayusculas. La foto de la ciudad se carga en Diseno › Fondo.\n- Anda en 16:9, 9:16, 1:1 y 4:5 (en vertical y cuadrado se acomoda mas alta)."
 }
