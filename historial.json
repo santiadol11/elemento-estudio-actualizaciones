@@ -394,5 +394,14 @@
     "minShell": 1,
     "date": "2026-12-02",
     "notes": "1.89 — Meteoro 4.0: «Completo · dia y extendido»\n- Plantilla nueva (familia De hoy): arriba la fecha, despues un panel azul con el icono y el pronostico del dia, y abajo los proximos dias en tarjetas azules con su pestana, icono y ▲ maxima / ▼ minima. Hecha sobre el diseno «meteoro noche».\n- En los datos de la izquierda elegis el dia, desde cuando empieza el extendido y cuantos dias (2 a 7).\n- Diseno › Colores: azul oscuro y claro, opacidad, color de la fecha y las pestanas, borde, redondeo, flechas y su color, iconos de noche (luna) y dias en mayusculas. La foto de la ciudad se carga en Diseno › Fondo.\n- Anda en 16:9, 9:16, 1:1 y 4:5 (en vertical y cuadrado se acomoda mas alta)."
+  },
+  {
+    "version": "1.90",
+    "file": "versiones/1.90/ELEMENTO_Estudio.html.gz",
+    "sha256": "ca86b61fad88fe24cb40b4af5aaa79b23824c40f3dd3a7dec74305b6e9db38a9",
+    "size": 8629095,
+    "minShell": 1,
+    "date": "2026-12-02",
+    "notes": "1.90 — Meteoro 4.1: «Mapa 3D · recorrido» mas facil\n- Los departamentos que se muestran en grande ahora se eligen a la izquierda, en los datos («Departamentos que se muestran en grande»), junto con los tiempos.\n- Boton «Ciudades principales»: Mariscal Estigarribia, Pedro Juan Caballero, Concepcion, Ciudad del Este y Encarnacion.\n- «Animacion general» (la entrada del pais) en un solo tiempo: 4 s de fabrica. Cada departamento se queda 5 s.\n- La ficha muestra en grande la ciudad y abajo «Departamento de …» (o al reves, a eleccion)."
   }
 ]
