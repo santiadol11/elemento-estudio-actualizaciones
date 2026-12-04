@@ -1,9 +1,9 @@
 {
-  "version": "1.90",
-  "file": "versiones/1.90/ELEMENTO_Estudio.html.gz",
-  "sha256": "ca86b61fad88fe24cb40b4af5aaa79b23824c40f3dd3a7dec74305b6e9db38a9",
-  "size": 8629095,
+  "version": "1.91",
+  "file": "versiones/1.91/ELEMENTO_Estudio.html.gz",
+  "sha256": "d28d1600b211be5989cd93c6d7764e68301bda0e13d1436686aa79840d94fd16",
+  "size": 8629442,
   "minShell": 1,
-  "date": "2026-12-02",
-  "notes": "1.90 — Meteoro 4.1: «Mapa 3D · recorrido» mas facil\n- Los departamentos que se muestran en grande ahora se eligen a la izquierda, en los datos («Departamentos que se muestran en grande»), junto con los tiempos.\n- Boton «Ciudades principales»: Mariscal Estigarribia, Pedro Juan Caballero, Concepcion, Ciudad del Este y Encarnacion.\n- «Animacion general» (la entrada del pais) en un solo tiempo: 4 s de fabrica. Cada departamento se queda 5 s.\n- La ficha muestra en grande la ciudad y abajo «Departamento de …» (o al reves, a eleccion)."
+  "date": "2026-12-04",
+  "notes": "1.91 — Meteoro 4.2: «Para After» del mapa 3D\n- En «Mapa 3D · recorrido», Salida › Para After: se baja el mapa en 3D con las burbujas blancas y la ficha, sin iconos, sin temperaturas (ni MAX / MIN), sin la fecha y sin el texto del pronostico. Los nombres de las ciudades quedan. Cada cosa se puede dejar o sacar.\n- Nuevo boton «Cuadro actual (.png)»: baja el cuadro que estas viendo, con las mismas opciones y transparencia."
 }
