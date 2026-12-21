@@ -1,9 +1,9 @@
 {
-  "version": "1.92",
-  "file": "versiones/1.92/ELEMENTO_Estudio.html.gz",
-  "sha256": "21ea8c1fc6fb26f13124996905c1d87cbd531e51442328b33595ad63dda6c40e",
-  "size": 8634807,
+  "version": "1.93",
+  "file": "versiones/1.93/ELEMENTO_Estudio.html.gz",
+  "sha256": "59434411da35d003012d1fab0797c2de3a602c183658c5a05dccd75c5d1b0c52",
+  "size": 8635136,
   "minShell": 1,
   "date": "2026-12-21",
-  "notes": "1.92 — Background 2.6: «Lluvia de monedas»\n- Capa nueva (Agregar capa › Archivo › Lluvia de monedas) y fondo listo «Lluvia de monedas».\n- Monedas en 3D: cara, cruz y canto con grosor, brillo metalico que pasa al girar y destellos.\n- Cara y cruz: tus imagenes (si traen fondo blanco se saca solo) o monedas dibujadas con un simbolo y un valor, en oro, plata, cobre, oro rosa o tus colores. La cruz puede ser dibujada, tu imagen, igual a la cara o mas oscura.\n- 10 formas de caer: girando, dando vueltas, como hoja, en remolino, rapidas con estela, rebotan en el piso, fuente, explosion desde el centro, flotan en su lugar o mezcla de todas.\n- Mas opciones: cantidad, tamano, tamanos distintos, velocidad, vueltas, grosor del canto, inclinacion, viento, vaiven, profundidad, sombra, resplandor, estela, montón de monedas abajo, centro libre y opacidad. Empalme perfecto."
+  "notes": "1.93 — Background 2.7\n- «Lluvia de monedas»: opcion «Empieza sin monedas (despues caen)». El video arranca vacio, espera los segundos que elijas y las monedas van entrando de a poco; si esta el montón abajo, se va llenando. (Con esta opcion el final no empalma con el principio.)"
 }
