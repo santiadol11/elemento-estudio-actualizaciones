@@ -1,9 +1,9 @@
 {
-  "version": "1.91",
-  "file": "versiones/1.91/ELEMENTO_Estudio.html.gz",
-  "sha256": "d28d1600b211be5989cd93c6d7764e68301bda0e13d1436686aa79840d94fd16",
-  "size": 8629442,
+  "version": "1.92",
+  "file": "versiones/1.92/ELEMENTO_Estudio.html.gz",
+  "sha256": "21ea8c1fc6fb26f13124996905c1d87cbd531e51442328b33595ad63dda6c40e",
+  "size": 8634807,
   "minShell": 1,
-  "date": "2026-12-04",
-  "notes": "1.91 — Meteoro 4.2: «Para After» del mapa 3D\n- En «Mapa 3D · recorrido», Salida › Para After: se baja el mapa en 3D con las burbujas blancas y la ficha, sin iconos, sin temperaturas (ni MAX / MIN), sin la fecha y sin el texto del pronostico. Los nombres de las ciudades quedan. Cada cosa se puede dejar o sacar.\n- Nuevo boton «Cuadro actual (.png)»: baja el cuadro que estas viendo, con las mismas opciones y transparencia."
+  "date": "2026-12-21",
+  "notes": "1.92 — Background 2.6: «Lluvia de monedas»\n- Capa nueva (Agregar capa › Archivo › Lluvia de monedas) y fondo listo «Lluvia de monedas».\n- Monedas en 3D: cara, cruz y canto con grosor, brillo metalico que pasa al girar y destellos.\n- Cara y cruz: tus imagenes (si traen fondo blanco se saca solo) o monedas dibujadas con un simbolo y un valor, en oro, plata, cobre, oro rosa o tus colores. La cruz puede ser dibujada, tu imagen, igual a la cara o mas oscura.\n- 10 formas de caer: girando, dando vueltas, como hoja, en remolino, rapidas con estela, rebotan en el piso, fuente, explosion desde el centro, flotan en su lugar o mezcla de todas.\n- Mas opciones: cantidad, tamano, tamanos distintos, velocidad, vueltas, grosor del canto, inclinacion, viento, vaiven, profundidad, sombra, resplandor, estela, montón de monedas abajo, centro libre y opacidad. Empalme perfecto."
 }
