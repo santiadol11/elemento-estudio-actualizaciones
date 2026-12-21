@@ -1,9 +1,9 @@
 {
-  "version": "1.93",
-  "file": "versiones/1.93/ELEMENTO_Estudio.html.gz",
-  "sha256": "59434411da35d003012d1fab0797c2de3a602c183658c5a05dccd75c5d1b0c52",
-  "size": 8635136,
+  "version": "1.94",
+  "file": "versiones/1.94/ELEMENTO_Estudio.html.gz",
+  "sha256": "c8932469d6d33640a44f1a39d945d685d739e24b356e0c7f81c7b4262a407e7a",
+  "size": 8635454,
   "minShell": 1,
   "date": "2026-12-21",
-  "notes": "1.93 — Background 2.7\n- «Lluvia de monedas»: opcion «Empieza sin monedas (despues caen)». El video arranca vacio, espera los segundos que elijas y las monedas van entrando de a poco; si esta el montón abajo, se va llenando. (Con esta opcion el final no empalma con el principio.)"
+  "notes": "1.94 — Background 2.8\n- Arreglo: con «Fondo › Transparente» no se veian las capas del Estudio (por ejemplo la lluvia de monedas) si debajo habia un color de fondo. Ahora, al pasar del Estudio a Transparente se apaga sola la capa que tapa todo y las demas quedan encima, listas para exportar en «MOV transparente». Al volver al Estudio esa capa se prende de nuevo."
 }
