@@ -439,5 +439,14 @@
     "minShell": 1,
     "date": "2026-12-21",
     "notes": "1.94 — Background 2.8\n- Arreglo: con «Fondo › Transparente» no se veian las capas del Estudio (por ejemplo la lluvia de monedas) si debajo habia un color de fondo. Ahora, al pasar del Estudio a Transparente se apaga sola la capa que tapa todo y las demas quedan encima, listas para exportar en «MOV transparente». Al volver al Estudio esa capa se prende de nuevo."
+  },
+  {
+    "version": "1.95",
+    "file": "versiones/1.95/ELEMENTO_Estudio.html.gz",
+    "sha256": "6d766b64f68340f0e844188cae52ba91d4700f70aed3a617a10635fbe1524cab",
+    "size": 8666809,
+    "minShell": 1,
+    "date": "2026-12-30",
+    "notes": "1.95 — App nueva: «Zocalos publicitarios» 1.0\n- Zocalos animados para publicidad (1920 x 220, 260, 300, 360, o dentro de una pantalla HD o vertical).\n- Escenas en secuencia: «Producto» (nombre en hasta 4 renglones, hasta 4 fotos con «+», sello, personaje y precio), «Cierre» (logo y frase, o una imagen) y «Texto». Se ordenan, duplican, ocultan y cada una tiene su duracion.\n- Burbujas de precio: cuotas + precio, solo el precio, antes / ahora (tachado), descuento %, contado y cuotas, etiqueta colgante, circulo y estallido. Pestaña trapecio, rectangulo, pildora o circulo; burbuja inclinada, rectangulo, pildora, burbujas, flecha o recta. Numeros que ruedan, cuentan desde cero, burbujas, rebote, maquina de escribir o barrido.\n- Personajes: video MOV con transparencia o MP4 con fondo verde/azul (chroma con borde suave y quita el reflejo verde), tambien fotos. Logos, sellos («Retira hoy y paga en febrero», «Nuevo»…) dibujados o con tu imagen.\n- 7 estilos listos (Electro rojo, Campaña, Super amarillo, Tecno azul, Negro y dorado, Verde salud, Naranja oferta), colores y tipografias de la marca, 10 fondos (diagonales, lineas en perspectiva, rayas, brillo, puntos, ondas, imagen, video, transparente…), 13 animaciones de entrada, movimientos mientras esta en pantalla, transiciones entre escenas y entrada / salida de la tira.\n- Mover y cambiar el tamaño de cada parte, deshacer y rehacer, varios zocalos guardados, «En pantalla» para verlo sobre un cuadro 16:9, arrastrar archivos a la ventana.\n- Exporta MP4, ProRes o MOV con transparencia (en el programa); en el navegador, MOV con transparencia y PNG."
   }
 ]
