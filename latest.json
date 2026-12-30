@@ -1,9 +1,9 @@
 {
-  "version": "1.95",
-  "file": "versiones/1.95/ELEMENTO_Estudio.html.gz",
-  "sha256": "6d766b64f68340f0e844188cae52ba91d4700f70aed3a617a10635fbe1524cab",
-  "size": 8666809,
+  "version": "1.96",
+  "file": "versiones/1.96/ELEMENTO_Estudio.html.gz",
+  "sha256": "ceb194012c9b826b21201895333cc31ef40aa1d9330c624a77091b2552877b69",
+  "size": 8669952,
   "minShell": 1,
   "date": "2026-12-30",
-  "notes": "1.95 — App nueva: «Zocalos publicitarios» 1.0\n- Zocalos animados para publicidad (1920 x 220, 260, 300, 360, o dentro de una pantalla HD o vertical).\n- Escenas en secuencia: «Producto» (nombre en hasta 4 renglones, hasta 4 fotos con «+», sello, personaje y precio), «Cierre» (logo y frase, o una imagen) y «Texto». Se ordenan, duplican, ocultan y cada una tiene su duracion.\n- Burbujas de precio: cuotas + precio, solo el precio, antes / ahora (tachado), descuento %, contado y cuotas, etiqueta colgante, circulo y estallido. Pestaña trapecio, rectangulo, pildora o circulo; burbuja inclinada, rectangulo, pildora, burbujas, flecha o recta. Numeros que ruedan, cuentan desde cero, burbujas, rebote, maquina de escribir o barrido.\n- Personajes: video MOV con transparencia o MP4 con fondo verde/azul (chroma con borde suave y quita el reflejo verde), tambien fotos. Logos, sellos («Retira hoy y paga en febrero», «Nuevo»…) dibujados o con tu imagen.\n- 7 estilos listos (Electro rojo, Campaña, Super amarillo, Tecno azul, Negro y dorado, Verde salud, Naranja oferta), colores y tipografias de la marca, 10 fondos (diagonales, lineas en perspectiva, rayas, brillo, puntos, ondas, imagen, video, transparente…), 13 animaciones de entrada, movimientos mientras esta en pantalla, transiciones entre escenas y entrada / salida de la tira.\n- Mover y cambiar el tamaño de cada parte, deshacer y rehacer, varios zocalos guardados, «En pantalla» para verlo sobre un cuadro 16:9, arrastrar archivos a la ventana.\n- Exporta MP4, ProRes o MOV con transparencia (en el programa); en el navegador, MOV con transparencia y PNG."
+  "notes": "1.96 — Zocalos publicitarios 1.1\n- Arreglo: la vista previa ya no se monta sobre la linea de tiempo y los controles.\n- Precio nuevo «Banda al borde»: banda inclinada que llega hasta el borde de la tira, con el texto arriba («AHORA CUOTAS DE») y el precio grande; entra deslizando con estela.\n- «Golpe al precio»: el numero se agranda y vuelve a los segundos que elijas (una vez o cada tanto).\n- El nombre del producto puede ser una imagen (el logo del modelo).\n- Movimiento «Avanza despacio» / «Retrocede despacio» para las fotos.\n- Cierre «Dividido con panel»: panel de color inclinado con el logo y la frase debajo, y del otro lado una etiqueta y un segundo logo (por ej. la marca del producto).\n- Entrada de la tira «Barra que barre» (con su color) y estilo listo «Blanco y rojo»."
 }
