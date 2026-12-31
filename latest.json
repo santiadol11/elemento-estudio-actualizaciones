@@ -1,9 +1,9 @@
 {
-  "version": "1.96",
-  "file": "versiones/1.96/ELEMENTO_Estudio.html.gz",
-  "sha256": "ceb194012c9b826b21201895333cc31ef40aa1d9330c624a77091b2552877b69",
-  "size": 8669952,
+  "version": "1.97",
+  "file": "versiones/1.97/ELEMENTO_Estudio.html.gz",
+  "sha256": "bdcc4982e33089524ca5a0b8d01bea56ece53b2b973fb328bbd01b4f0a9189e5",
+  "size": 8672509,
   "minShell": 1,
-  "date": "2026-12-30",
-  "notes": "1.96 — Zocalos publicitarios 1.1\n- Arreglo: la vista previa ya no se monta sobre la linea de tiempo y los controles.\n- Precio nuevo «Banda al borde»: banda inclinada que llega hasta el borde de la tira, con el texto arriba («AHORA CUOTAS DE») y el precio grande; entra deslizando con estela.\n- «Golpe al precio»: el numero se agranda y vuelve a los segundos que elijas (una vez o cada tanto).\n- El nombre del producto puede ser una imagen (el logo del modelo).\n- Movimiento «Avanza despacio» / «Retrocede despacio» para las fotos.\n- Cierre «Dividido con panel»: panel de color inclinado con el logo y la frase debajo, y del otro lado una etiqueta y un segundo logo (por ej. la marca del producto).\n- Entrada de la tira «Barra que barre» (con su color) y estilo listo «Blanco y rojo»."
+  "date": "2026-12-31",
+  "notes": "1.97 — Zocalos publicitarios 1.2\n- Mover con el mouse: en la vista previa arrastras cualquier parte (cada foto de producto por separado, el nombre, el sello, el personaje, el precio, los logos, la frase y la etiqueta del cierre). Shift: en linea recta. Ruedita: agrandar o achicar. Doble clic: vuelve a su lugar. Flechas: mover lo elegido de a 1 (Shift: de a 10).\n- «Banda al borde» con «Burbuja de cuotas» («AHORA 30X»): pestaña a la izquierda de la banda, con su forma y colores."
 }
